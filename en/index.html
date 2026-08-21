@@ -12,7 +12,7 @@
     <section class="card">
       <h1>BinauralNature Privacy Policy</h1>
       <p class="notice">Applies to BinauralNature on Google Play, Huawei AppGallery and Uptodown.</p>
-      <p class="notice">Last updated: July 15, 2026.</p>
+      <p class="notice">Last updated: August 21, 2026.</p>
 
       <nav>
         <a href="../es/">ES</a>
@@ -26,7 +26,7 @@
       <p>BinauralNature is a sound wellness app with binaural audio sessions, soft noise and nature sounds. This policy explains how privacy is handled in the current version of the app, including the Pro purchases available on some stores.</p>
 
       <h2>2. Usage data collection</h2>
-      <p>BinauralNature does not require its own account, does not require login, does not collect personal data about your app usage (sessions played, sounds chosen, listening time) and does not send that data to our own servers. This remains true even though the app includes Pro purchases: section 6 explains what payment data each store processes, which is separate from the app's usage data.</p>
+      <p>BinauralNature does not require its own account, does not require login, does not collect personal data about your app usage (sessions played, sounds chosen, listening time) and does not send that data to our own servers. This remains true even though the app includes Pro purchases: section 6 explains what payment data each store processes, which is separate from the app's usage data. The only exception is the optional subscription check described in section 7, which sends to our own server only the email you type, never usage data.</p>
 
       <h2>3. Local audio and app use</h2>
       <p>Binaural sounds, soft noise and nature sounds are played locally on the device. The included audio files are part of the app and do not require external downloads from inside the app.</p>
@@ -44,25 +44,37 @@
       <p><strong>Uptodown:</strong> this version is Free only, with no purchases or subscriptions.</p>
       <p>In no case does BinauralNature see or store your payment method, card details or your Google or Huawei account password. Billing, renewal, cancellation and refund handling depends on each store and your account there.</p>
 
-      <h2>7. Permissions</h2>
+      <h2>7. Optional Silentium Supernova subscription check</h2>
+      <p>Besides the store purchases in section 6, BinauralNature can unlock Pro if you already hold a Silentium Supernova subscription taken out outside the store. This check is <strong>entirely optional</strong> and is available on all three stores, because that payment happens outside them.</p>
+      <p><strong>What is sent.</strong> If you open the <em>Pro</em> screen, type your email into “Verify your subscription by email” and press “Verify subscription”, the app sends over HTTPS <strong>only that email address</strong> to <code>https://api.silentiumsupernova.com/check/{email}</code>. The server answers only whether that subscription is active and, if so, which product it is.</p>
+      <p><strong>What is NOT sent.</strong> No app usage data is sent: no sessions played, no sounds chosen, no listening time, no saved presets, no device identifiers and no advertising identifiers.</p>
+      <p><strong>Who receives it.</strong> The server <code>api.silentiumsupernova.com</code> is a Silentium Supernova server operated by the developer named in section 12. It is not an analytics or advertising provider, and the email is not passed to third parties for commercial purposes.</p>
+      <p><strong>Purpose and legal basis.</strong> The sole purpose is to confirm your entitlement to Pro features. The legal basis is performance of the subscription contract you entered into voluntarily.</p>
+      <p><strong>How often.</strong> If you never enter an email, the app never contacts that server. Once verified, the result is stored on the device and the app revalidates at most <strong>once every 24 hours</strong>, in the background. There is no check on every app launch.</p>
+      <p><strong>How it is stored.</strong> The email and the verification result are stored encrypted on the device using Android Keystore and AES-GCM, together with the date of the last check. The encryption key never leaves the device's secure store.</p>
+      <p><strong>How to revoke it.</strong> You can delete that data at any time from <em>Pro → Verify your subscription by email → Unlink this email</em>. That removes both the email and the stored result from the device. It is also removed by clearing the app's data or uninstalling it.</p>
+      <p><strong>If there is no connection.</strong> If the server does not answer, the app does not block: the Free version keeps working normally and the last confirmed state is preserved. A network failure never withdraws an already verified Pro.</p>
+
+      <h2>8. Permissions</h2>
       <p>The permissions included in each version of BinauralNature exist solely for the purposes described below — they are not used for tracking or advertising:</p>
       <p><strong>Google Play:</strong> <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code> (needed for Google Play Billing to query products and start or restore a purchase), and <code>com.android.vending.BILLING</code> (standard Android permission required by Google Play to offer in-app purchases).</p>
       <p><strong>Huawei AppGallery:</strong> <code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code> (for Huawei IAP, for the same purpose as on Google Play), plus <code>android.permission.REQUEST_INSTALL_PACKAGES</code> and Huawei AppGallery's common data permission — these last two are not related to Pro purchases, but to the app's update-check feature through Huawei AppGallery.</p>
-      <p><strong>Uptodown:</strong> this version includes no network or purchase permission.</p>
+      <p><strong>Uptodown:</strong> this version includes no purchase permission. The published 1.0.0 version includes no network permission either. From the version that introduces the check in section 7 onwards, this variant declares <code>android.permission.INTERNET</code> solely for that check.</p>
+      <p>On Google Play and Huawei AppGallery, <code>android.permission.INTERNET</code> also supports the subscription check described in section 7. Audio playback and the rest of the app keep working offline.</p>
 
-      <h2>8. Store platforms</h2>
+      <h2>9. Store platforms</h2>
       <p>This policy applies to published or candidate versions of BinauralNature on Google Play, Huawei AppGallery and Uptodown, with the per-store differences described in sections 6 and 7.</p>
       <span class="badge">Google Play</span>
       <span class="badge">Huawei AppGallery</span>
       <span class="badge">Uptodown</span>
 
-      <h2>9. Children and sensitive data</h2>
+      <h2>10. Children and sensitive data</h2>
       <p>The app is not specifically directed to children and does not request sensitive data. BinauralNature is not a medical app, does not diagnose, does not treat diseases and does not promise clinical outcomes.</p>
 
-      <h2>10. Changes to this policy</h2>
-      <p>This version of the policy already reflects Pro purchases and the associated network permissions. If the app adds its own accounts, ads, analytics, cloud features or other new permissions not described here in the future, this policy will be reviewed and updated before publishing those changes.</p>
+      <h2>11. Changes to this policy</h2>
+      <p>This version of the policy reflects Pro purchases, the associated network permissions and the optional Silentium Supernova subscription check. Change of August 21, 2026: that check was added (section 7); before it, the app used the network only for store purchases, and the Uptodown variant did not use the network at all. If the app adds its own accounts, ads, analytics, cloud features or other new permissions not described here in the future, this policy will be reviewed and updated before publishing those changes.</p>
 
-      <h2>11. Contact</h2>
+      <h2>12. Contact</h2>
       <p>Developer contact: pacodasilvaortega@gmail.com</p>
 
       <footer>BinauralNature — local privacy, non-medical sound wellness.</footer>
